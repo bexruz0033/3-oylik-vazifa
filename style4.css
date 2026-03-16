@@ -1,0 +1,241 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    margin: 0; 
+    background-image: url("./Hexagon.svg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+header {
+    padding: 20px 0px;
+    position: sticky;
+    top: 0px;
+}
+
+header .container {
+    backdrop-filter: blur(8px);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 15px;
+    padding: 10px 30px;
+    background-color: rgba(255, 255, 255, 0.08);
+}
+.container{
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 10px 0px;
+    overflow: hidden;
+    border-radius: 15px;
+}
+.lom{
+    display: flex;
+    align-items: center ;
+    /* justify-content: space-around; */
+    gap: 20px;
+    font-size: 20px;
+}
+.q1{
+    color:white;
+    position: relative;
+}
+.q1::after{
+    content: "";
+    width: 0%;
+    height: 3px;
+    background-color: white;
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transition: 1s;
+    border-radius: 10px;
+}
+.q1:hover::after{
+    width: 100%;
+    left: 0;
+}
+.q1:hover{
+    color: aqua;
+}
+.qq{
+    width: 150px;
+}
+.aa{
+    color: white;
+    font-weight: 800;
+    font-size:80px;
+}
+.a{
+    color: white;
+    font-weight: 500;
+    font-size: 23px;
+}
+.s1{
+    text-decoration: none;
+}
+
+.d1 .container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: calc(100vh - 63px);
+}
+.mm{
+    width: 150px;
+    height: 50px;
+    border-radius: 20px;
+    border: none;
+    background-color: black;
+    color: white;
+    font-size: 20px;
+    transition: 0.7s;
+}
+.q2{
+    width: 600px;
+    height: 350px;
+    border-radius: 20px;
+    border: 3px solid gray;
+}
+.lopp{
+    justify-content: space-around;
+    align-content: center;
+    height: calc(100vh - 63px);
+}
+h3{
+    font-size: 40px;
+    color: white;
+}
+h1{
+    text-align: center;
+    padding-top: 100px;
+    font-size: 50px;
+    background: linear-gradient(90deg, rgb(255, 255, 255) 0% 40%, black);
+    background-clip : text;
+    color: transparent;
+}
+button {
+    width: 150px;
+    height: 50px;
+    border-radius: 15px;
+    border: none;
+    background-color: white;
+    color: black;
+    font-size: 20px;
+    border: 3px solid blue;
+    transition: 0.8s;
+}
+button:hover{
+    background-color: blue;
+    color: white;
+    transform: scale(1.1);
+    
+}
+.mm {
+    width: 150px;
+    height: 50px;
+    border-radius: 15px;
+    border: none;
+    background-color: white;
+    color: black;
+    font-size: 20px;
+    border: 3px solid blue;
+    transition: 0.8s;
+}
+.mm:hover{
+    background-color: blue;
+    color: white;
+    transform: translateY(-5px) scale(1); 
+}
+.kom{
+    display: flex;
+    gap: 30px;
+}
+.ss{
+    width: 400px;
+    height: 350px;
+    border-radius: 20px;
+    object-fit: cover;
+}
+.yur{
+    display: flex;
+    gap: 20px;
+    animation: yur 4s linear infinite;
+    padding: 40px 0px;
+}
+.card{
+    width: 400px;
+    height: 300px;
+    flex-shrink: 0;
+    border-radius: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.6s;
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(45deg, rgb(200, 0, 255), rgb(0,132, 255));
+}
+.yur:hover{
+    animation-play-state: paused;
+}
+@keyframes yur{
+    from{
+        transform: translateX(0);
+    }
+    to{
+        transform: translateX(calc(-100% - 150px));
+    }
+}
+.card:hover{
+    transform: translateY(-20px) scale(1.05);
+}
+.matn{
+    position: absolute;
+    height: 100px;    
+    width: 100%;
+    background-color: #00000032;
+    text-align: center;
+    align-content: center;
+    bottom: -20px;
+    transform: translateY(300px);
+    transition: 1s;
+    backdrop-filter: blur(4px); 
+    font-size: 20px;
+    color: white;
+}
+
+.card:hover .matn{
+    transform: translateY(0px);
+}
+.footer {
+  background: #111;
+  color: #fff;
+  padding: 20px 0;
+  font-family: Arial, sans-serif;
+}
+.footer-link{
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+}
+.footer .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.list{
+    display: flex;
+    list-style: none;
+    gap: 40px;
+}
+.footer-logo{
+    width: 100px;
+}
+
+.footer-bottom{
+    text-align: center;
+    border-top: 2px solid rgba(255, 255, 255, 0.485) ;
+}

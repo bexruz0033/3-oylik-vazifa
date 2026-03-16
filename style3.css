@@ -1,0 +1,294 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: black;
+}
+
+.oto {
+    display: flex;
+    width: 1300px;
+    gap: 20px;
+    padding-top:100px ;
+}
+.ota {
+    display: flex;
+    width: 1300px;
+    gap: 20px;
+}
+header {
+    padding: 20px 0px;
+    position: sticky;
+    top: 0px;
+    z-index: 9999;
+}
+
+header .container {
+    backdrop-filter: blur(10px);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 15px;
+    padding: 5px 30px;
+    background-color:rgba(255, 255, 255, 0.299);
+}
+
+
+.bol {
+    text-align: center;
+    align-content: center;
+    flex: 1;
+    width: 350px;
+    height: 500px;
+    border-radius: 20px;
+    background: #ffffff20;
+    backdrop-filter: blur(8px);
+    transition: 0.8s;
+    overflow: hidden;
+    position: relative;
+    opacity: 1;
+    border: 3px solid white;
+}
+.bol:hover{
+    flex: 2;
+}
+.qqq{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: absolute;
+    left: 0px;
+    top: 0;
+    opacity: 0;
+    transition: 0.8s;
+}
+.bola:hover .qqq{
+    opacity: 1;
+}
+.ota:hover .bol:not(:hover){
+    background-color: rgba(255, 255, 255, 0.308);
+    filter: grayscale(120%) blur(6px);
+}
+.qqq{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: absolute;
+    left: 0px;
+    top: 0;
+    opacity: 0;
+    transition: 0.8s;
+}
+.bol:hover .qqq{
+    opacity: 1;
+}
+
+
+span {
+    font-family: Arial, Helvetica, sans-serif;
+    transform: rotate(180deg);
+    color: white;
+    font-size: 50px;
+    font-weight: bold;
+    writing-mode: vertical-lr;
+    transition: 0.8s;
+}
+
+.bol:hover span {
+    opacity: 0;
+}
+
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.lom {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    font-size: 20px;
+}
+
+.q1 {
+    color: white;
+    position: relative;
+}
+
+.q1::after {
+    content: "";
+    width: 0%;
+    height: 3px;
+    background-color: white;
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transition: 1s;
+    border-radius: 10px;
+}
+
+.q1:hover::after {
+    width: 100%;
+    left: 0;
+}
+
+.q1:hover {
+    color: aqua;
+}
+
+.qq {
+    width: 150px;
+}
+
+.aa {
+    color: white;
+    font-weight: 800;
+    font-size: 80px;
+}
+
+.a {
+    color: white;
+    font-weight: 500;
+    font-size: 23px;
+}
+
+.s1 {
+    text-decoration: none;
+}
+
+.d1 .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: calc(100vh - 63px);
+}
+
+.aaa {
+    width: 350px;
+    height: 300px;
+    border-radius: 20px;
+    border: 3px solid rgb(0, 0, 0);
+}
+
+button {
+    width: 150px;
+    height: 50px;
+    border-radius: 15px;
+    border: none;
+    background-color: white;
+    color: black;
+    font-size: 20px;
+    border: 3px solid blue;
+    transition: 0.8s;
+}
+button:hover{
+    background-color: blue;
+    color: white;
+    transform: translateY(-10px) scale(1.1);
+    
+}
+
+section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+.katta-rasm{
+    height:670px;
+}
+.lola{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.matn{
+    position: absolute;
+    height: 100px;    
+    width: 100%;
+    background-color: #00000032;
+    text-align: center;
+    align-content: center;
+    bottom: -20px;
+    transform: translateY(300px);
+    transition: 1s;
+    backdrop-filter: blur(10px);
+    font-size: 20px;
+    color: white;
+}
+
+.bol:hover .matn{
+    transform: translateY(0px);
+}
+
+.video{
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: -1;
+    filter: brightness(30%);
+}
+.footer {
+  background: #111;
+  color: #fff;
+  padding: 40px 0 0;
+  font-family: Arial, sans-serif;
+}
+
+.footer-container {
+  width: 90%;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 30px;
+}
+
+.footer-box h2,
+.footer-box h3 {
+  margin-bottom: 15px;
+}
+
+.footer-box p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #ccc;
+}
+
+.footer-box ul {
+  list-style: none;
+}
+
+.footer-box ul li {
+  margin-bottom: 10px;
+}
+
+.footer-box ul li a {
+  color: #ccc;
+  text-decoration: none;
+}
+
+.footer-box ul li a:hover {
+  color: #00ffcc;
+}
+
+.socials a {
+  display: inline-block;
+  margin-right: 10px;
+  color: #ccc;
+  text-decoration: none;
+}
+
+.socials a:hover {
+  color: #00ffcc;
+}
+
+.footer-bottom {
+  text-align: center;
+  padding: 15px 0;
+  background: #000;
+  margin-top: 30px;
+  font-size: 14px;
+}
